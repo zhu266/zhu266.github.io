@@ -1,21 +1,44 @@
+# Your paper list. One block per paper, newest first.
+#
+# Required lines:  title, authors, conference
+# Optional lines:  page, arxiv, pdf, code, notes, abstract, bib
+#                  (delete any optional line you don't need)
+#
+# Rules that keep this file valid:
+#   - Keep the spaces at the start of each line exactly as they are.
+#   - Put a title in "quotes" if it contains a colon (:).
+#   - In "abstract" and "bib", every line must start with 6 spaces.
+
 main:
 
-  - title: Continual Learning for Abdominal Multi-Organ and Tumor Segmentation
-    authors: Yixiao Zhang, Xinyi Li, Huimiao Chen, Alan Yuille, <strong>Yaoyao Liu*</strong>, Zongwei Zhou* (*Corresponding authors)
-    conference_short: MICCAI
-    conference: International Conference on Medical Image Computing and Computer-Assisted Intervention <strong>(MICCAI)</strong>, 2023.
-    pdf: https://arxiv.org/pdf/2306.00988.pdf
-    code: https://github.com/MrGiovanni/ContinualLearning
-    bibtex: https://bib.yliu.me/MICCAI23.txt
-    image: ./assets/img/teaser_example_2.webp
-    notes: Early Accept
+  - title: Optimal Pricing under Logit-Based Choice Model
+    authors: <strong>Haisheng Zhu</strong>, <a href="https://taotaoohe.github.io/">Taotao He</a>, and <a href="https://web.ics.purdue.edu/~mtawarma/">Mohit Tawarmalani</a>
+    conference: <em>Operations Research</em> (under review)
+    arxiv: https://arxiv.org/abs/2611.37009
+    # To add an "abstract" button, delete the "# " at the start of the next
+    # two lines and paste your abstract from the arXiv page:
+    # abstract: >
+    #   Paste the abstract here. Every line must start with six spaces.
+    bib: |
+      @article{zhu2026pricing,
+        title   = {Optimal Pricing under Logit-Based Choice Model},
+        author  = {Zhu, Haisheng and He, Taotao and Tawarmalani, Mohit},
+        journal = {arXiv preprint arXiv:2611.37009},
+        year    = {2026}
+      }
 
-  - title: "Mnemonics Training: Multi-Class Incremental Learning without Forgetting"
-    authors: <strong>Yaoyao Liu</strong>, Yuting Su, An-An Liu, Bernt Schiele, Qianru Sun
-    conference_short: CVPR
-    conference: IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2020.
-    pdf: https://arxiv.org/pdf/2002.10211.pdf
-    code: https://github.com/yaoyao-liu/class-incremental-learning/tree/main/mnemonics-training
-    page: https://class-il.mpi-inf.mpg.de/mnemonics/
-    notes: Oral Presentation
-    image: ./assets/img/teaser_example.webp
+  - title: Axis-Aligned Relaxations for Mixed-Integer Nonlinear Programming
+    authors: <strong>Haisheng Zhu</strong>, <a href="https://taotaoohe.github.io/">Taotao He</a>, and <a href="https://web.ics.purdue.edu/~mtawarma/">Mohit Tawarmalani</a>
+    conference: <em>Mathematical Programming</em> (major revision)
+    arxiv: https://arxiv.org/abs/2603.18458
+    # To add an "abstract" button, delete the "# " at the start of the next
+    # two lines and paste your abstract from the arXiv page:
+    # abstract: >
+    #   Paste the abstract here. Every line must start with six spaces.
+    bib: |
+      @article{zhu2026axis,
+        title   = {Axis-Aligned Relaxations for Mixed-Integer Nonlinear Programming},
+        author  = {Zhu, Haisheng and He, Taotao and Tawarmalani, Mohit},
+        journal = {arXiv preprint arXiv:2603.18458},
+        year    = {2026}
+      }
