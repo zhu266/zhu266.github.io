@@ -4,20 +4,12 @@ layout: homepage
 
 ## About Me
 
-I am a Ph.D. student at ...
+I am a Ph.D. student in [Quantitative Methods](https://business.purdue.edu/academics/quantitative-methods/) at Mitch Daniels School of Business, Purdue University. I am advised by Professor [Mohit Tawarmalani](https://www.mohit.prof) and Professor [Taotao He](https://taotaoohe.github.io).
 
 ## Research Interests
+My research is in global optimization and mixed-integer nonlinear programming (MINLP). Specifically, I am interested in developing techniques that yield stronger relaxations for MINLPs, and in developing computational tools toward building an MINLP solver.
 
-- **Computer Vision:** image recognition, image generation, video captioning
-- **Machine Learning:** meta-learning, incremental learning, transfer learning
-
-## News
-
-- **[Feb. 2020]** Our paper about incremental learning is accepted to CVPR 2020.
-- **[Feb. 2020]** We will host the ACM Multimedia Asia 2020 conference in Singapore!
-- **[Sept. 2019]** Our paper about few-shot learning is accepted to NeurIPS 2019.
-- **[Mar. 2019]** Our paper about few-shot learning is accepted to CVPR 2019.
+I am also interested in applying these techniques to real-world problems, such as pricing.
 
 {% include_relative _includes/publications.md %}
 
-{% include_relative _includes/service.md %}
