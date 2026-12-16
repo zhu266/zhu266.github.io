@@ -11,3 +11,9 @@ My research is in global optimization and mixed-integer nonlinear programming (M
 
 {% include_relative _includes/publications.md %}
 
+## Talks
+- **MINLP Relaxation via Lifting and Computational Geometry**<br>
+  INFORMS Annual Meeting, Atlanta, Oct 2025. [slides](assets/files/Informs 2025.pdf)
+- **Optimal Pricing under Logit-Based Choice Model**<br>
+  INFORMS Annual Meeting, San Francisco, Nov 2026. [slides](assets/files/Informs 2026.pdf)
+
