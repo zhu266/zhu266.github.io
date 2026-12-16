@@ -4,11 +4,10 @@
 <ol class="bibliography">
 
 {% for paper in site.data.publications.main %}
-{% assign paper_link = paper.page | default: paper.arxiv | default: paper.pdf %}
 <li class="paper">
 <div class="pub-row">
   <div class="col-sm-9">
-    <div class="title">{% if paper_link %}<a href="{{ paper_link }}" target="_blank" rel="noopener">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}</div>
+    <div class="title">{% if paper.page %}<a href="{{ paper.page }}" target="_blank" rel="noopener">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}</div>
     <div class="author">{{ paper.authors }}</div>
     <div class="periodical">{{ paper.conference }}</div>
     <div class="links">
@@ -33,7 +32,8 @@
   .paper-heading-link { font-size: 15px; font-weight: normal; }
   .publications ol.bibliography li.paper { min-height: 0; margin-bottom: 1.4rem; }
   .publications ol.bibliography li.paper .col-sm-9 { padding-left: 0; padding-right: 0; }
-  .publications ol.bibliography li.paper .title { font-weight: normal; }
+  .publications ol.bibliography li.paper .title { font-weight: bold; }
+  .publications ol.bibliography li.paper .title a { font-weight: normal; }
   .publications .paper-btn {
     display: inline-block;
     margin: 5px 4px 0 0;
