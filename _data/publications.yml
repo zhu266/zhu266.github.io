@@ -3,6 +3,7 @@
 # Required lines:  title, authors, conference
 # Optional lines:  page, arxiv, pdf, code, notes, abstract, bib
 #                  (delete any optional line you don't need)
+#                  "page" turns the title into a link; without it the title is plain text.
 #
 # Rules that keep this file valid:
 #   - Keep the spaces at the start of each line exactly as they are.
@@ -12,7 +13,7 @@
 main:
 
   - title: Optimal Pricing under Logit-Based Choice Model
-    authors: <strong>Haisheng Zhu</strong>, <a href="https://taotaoohe.github.io/">Taotao He</a>, and <a href="https://web.ics.purdue.edu/~mtawarma/">Mohit Tawarmalani</a>
+    authors: <strong>Haisheng Zhu</strong>, Taotao He, and Mohit Tawarmalani
     conference: <em>Operations Research</em> (under review)
     arxiv: https://arxiv.org/abs/2611.37009
     # To add an "abstract" button, delete the "# " at the start of the next
@@ -21,7 +22,7 @@ main:
     #   Paste the abstract here. Every line must start with six spaces.
 
   - title: Axis-Aligned Relaxations for Mixed-Integer Nonlinear Programming
-    authors: <strong>Haisheng Zhu</strong>, <a href="https://taotaoohe.github.io/">Taotao He</a>, and <a href="https://web.ics.purdue.edu/~mtawarma/">Mohit Tawarmalani</a>
+    authors: <strong>Haisheng Zhu</strong>, Taotao He, and Mohit Tawarmalani
     conference: <em>Mathematical Programming</em> (major revision)
     arxiv: https://arxiv.org/abs/2603.18458
     # To add an "abstract" button, delete the "# " at the start of the next
