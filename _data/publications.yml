@@ -19,13 +19,6 @@ main:
     # two lines and paste your abstract from the arXiv page:
     # abstract: >
     #   Paste the abstract here. Every line must start with six spaces.
-    bib: |
-      @article{zhu2026pricing,
-        title   = {Optimal Pricing under Logit-Based Choice Model},
-        author  = {Zhu, Haisheng and He, Taotao and Tawarmalani, Mohit},
-        journal = {arXiv preprint arXiv:2611.37009},
-        year    = {2026}
-      }
 
   - title: Axis-Aligned Relaxations for Mixed-Integer Nonlinear Programming
     authors: <strong>Haisheng Zhu</strong>, <a href="https://taotaoohe.github.io/">Taotao He</a>, and <a href="https://web.ics.purdue.edu/~mtawarma/">Mohit Tawarmalani</a>
@@ -35,10 +28,3 @@ main:
     # two lines and paste your abstract from the arXiv page:
     # abstract: >
     #   Paste the abstract here. Every line must start with six spaces.
-    bib: |
-      @article{zhu2026axis,
-        title   = {Axis-Aligned Relaxations for Mixed-Integer Nonlinear Programming},
-        author  = {Zhu, Haisheng and He, Taotao and Tawarmalani, Mohit},
-        journal = {arXiv preprint arXiv:2603.18458},
-        year    = {2026}
-      }
