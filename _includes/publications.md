@@ -1,50 +1,78 @@
-<h2 id="publications" class="publications-heading">Publications</h2>
+<h2 id="publications" class="publications-heading">Research Papers{% if site.google_scholar %} <span class="paper-heading-link">&#91;<a href="{{ site.google_scholar }}" target="_blank" rel="noopener">Google Scholar</a>&#93;</span>{% endif %}</h2>
 
 <div class="publications">
 <ol class="bibliography">
 
-{% for link in site.data.publications.main %}
-
-<li>
+{% for paper in site.data.publications.main %}
+{% assign paper_link = paper.page | default: paper.arxiv | default: paper.pdf %}
+<li class="paper">
 <div class="pub-row">
-  <div class="col-sm-3 abbr{% unless link.image %} no-teaser{% endunless %}">
-    {% if link.image %}
-    <img src="{{ link.image }}" class="teaser img-fluid z-depth-1" alt="{{ link.title | strip_html | escape }}" loading="lazy">
-    {% endif %}
-    {% if link.conference_short %}
-    <abbr class="badge{% unless link.image %} badge-static{% endunless %}">{{ link.conference_short }}</abbr>
-    {% endif %}
-  </div>
   <div class="col-sm-9">
-    <div class="title">{% if link.pdf %}<a href="{{ link.pdf }}">{{ link.title }}</a>{% else %}{{ link.title }}{% endif %}</div>
-    <div class="author">{{ link.authors }}</div>
-    <div class="periodical"><em>{{ link.conference }}</em></div>
+    <div class="title">{% if paper_link %}<a href="{{ paper_link }}" target="_blank" rel="noopener">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}</div>
+    <div class="author">{{ paper.authors }}</div>
+    <div class="periodical">{{ paper.conference }}</div>
     <div class="links">
-      {% if link.pdf %}
-      <a href="{{ link.pdf }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">PDF</a>
-      {% endif %}
-      {% if link.code %}
-      <a href="{{ link.code }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">Code</a>
-      {% endif %}
-      {% if link.page %}
-      <a href="{{ link.page }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">Project Page</a>
-      {% endif %}
-      {% if link.bibtex %}
-      <a href="{{ link.bibtex }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">BibTex</a>
-      {% endif %}
-      {% if link.notes %}
-      <strong><i class="notes">{{ link.notes }}</i></strong>
-      {% endif %}
-      {% if link.others %}
-      {{ link.others }}
-      {% endif %}
+      {% if paper.bib %}<button type="button" class="paper-btn" aria-expanded="false" aria-controls="bib-{{ forloop.index }}" onclick="togglePaperBox(this, 'bib-{{ forloop.index }}')">bib</button>{% endif %}
+      {% if paper.abstract %}<button type="button" class="paper-btn" aria-expanded="false" aria-controls="abstract-{{ forloop.index }}" onclick="togglePaperBox(this, 'abstract-{{ forloop.index }}')">abstract</button>{% endif %}
+      {% if paper.pdf %}<a class="paper-btn" href="{{ paper.pdf }}" target="_blank" rel="noopener">pdf</a>{% endif %}
+      {% if paper.arxiv %}<a class="paper-btn" href="{{ paper.arxiv }}" target="_blank" rel="noopener">arXiv</a>{% endif %}
+      {% if paper.code %}<a class="paper-btn" href="{{ paper.code }}" target="_blank" rel="noopener">code</a>{% endif %}
+      {% if paper.notes %}<span class="paper-notes">{{ paper.notes }}</span>{% endif %}
     </div>
+    {% if paper.bib %}<pre id="bib-{{ forloop.index }}" class="paper-box">{{ paper.bib | strip | escape }}</pre>{% endif %}
+    {% if paper.abstract %}<div id="abstract-{{ forloop.index }}" class="paper-box">{{ paper.abstract | strip | escape }}</div>{% endif %}
   </div>
 </div>
 </li>
-<br>
-
 {% endfor %}
 
 </ol>
 </div>
+
+<style>
+  .paper-heading-link { font-size: 15px; font-weight: normal; }
+  .publications ol.bibliography li.paper { min-height: 0; margin-bottom: 1.4rem; }
+  .publications ol.bibliography li.paper .col-sm-9 { padding-left: 0; padding-right: 0; }
+  .publications ol.bibliography li.paper .title { font-weight: normal; }
+  .publications .paper-btn {
+    display: inline-block;
+    margin: 5px 4px 0 0;
+    padding: 2px 11px;
+    border: 0;
+    border-radius: 999px;
+    background: rgba(128, 128, 128, 0.16);
+    color: inherit;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 12px;
+    line-height: 1.6;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .publications .paper-btn:hover,
+  .publications .paper-btn[aria-expanded="true"] { background: rgba(128, 128, 128, 0.34); }
+  .publications .paper-notes { margin-left: 4px; color: #c0392b; font-style: italic; font-weight: bold; }
+  .publications .paper-box {
+    display: none;
+    margin: 8px 0 0;
+    padding: 10px 12px;
+    border: 0;
+    border-left: 3px solid rgba(128, 128, 128, 0.4);
+    border-radius: 0;
+    background: rgba(128, 128, 128, 0.08);
+    color: inherit;
+    font-size: 14px;
+    line-height: 1.5;
+    text-align: left;
+  }
+  .publications .paper-box.open { display: block; }
+  .publications pre.paper-box { max-width: none; font-size: 12px; white-space: pre-wrap; word-break: break-word; }
+</style>
+
+<script>
+  function togglePaperBox(button, id) {
+    var box = document.getElementById(id);
+    if (!box) { return; }
+    var isOpen = box.classList.toggle("open");
+    button.setAttribute("aria-expanded", isOpen ? "true" : "false");
+  }
+</script>
