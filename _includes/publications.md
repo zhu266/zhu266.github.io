@@ -33,6 +33,16 @@
   .publications ol.bibliography li.paper { min-height: 0; margin-bottom: 1.4rem; }
   .publications ol.bibliography li.paper .col-sm-9 { padding-left: 0; padding-right: 0; }
   .publications ol.bibliography li.paper .title { font-weight: bold; }
+  .publications ol.bibliography li.paper .title,
+  .publications ol.bibliography li.paper .author,
+  .publications ol.bibliography li.paper .periodical { color: #222222; }
+{% if site.auto_dark_mode %}
+  @media (prefers-color-scheme: dark) {
+    .publications ol.bibliography li.paper .title,
+    .publications ol.bibliography li.paper .author,
+    .publications ol.bibliography li.paper .periodical { color: #eeeff0; }
+  }
+{% endif %}
   .publications ol.bibliography li.paper .title a { font-weight: normal; }
   .publications .paper-btn {
     display: inline-block;
